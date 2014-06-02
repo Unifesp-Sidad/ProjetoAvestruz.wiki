@@ -9,7 +9,7 @@ Avestruz primeiros passos:
 * Instalar o Phonegap/Cordova:
  1. Instalar NodeJS: https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
  2. Teste a instalação do Node invocando **node** e **npm** no console
- 3. Instale o Phonegap/Cordova: **$ sudo npm install -g cordova **
+ 3. Instale o Phonegap/Cordova: ** $ sudo npm install -g cordova **
 
 # Primeiro projeto teste:
 * Siga os passos do Getting Started do Android:
