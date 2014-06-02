@@ -1,4 +1,8 @@
 Avestruz primeiros passos:
+# Meios de comunicação:
+* Crie uma conta no GitHub para poder sincronizar os códigos
+* Crie uma conta no Trello (https://trello.com), e mande um e-mail para mts.seven@gmail.com com o assunto "ADD TRELLO BOARD" (creio que é o jeito mais fácil de eu achar vocês para adicionar na board)
+
 
 # Configuração do ambiente de trabalho:
 * Verificar as máquinas do laboratório Sidad
