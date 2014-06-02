@@ -3,7 +3,7 @@ Avestruz primeiros passos:
 # Configuração do ambiente de trabalho:
 * Verificar as máquinas do laboratório Sidad
 * Melhorar os conhecimentos em Linux (comandos e instalações)
-* Instalar Git: **$ apt-get install git**
+* Instalar Git: **$ sudo apt-get install git**
 * Instalar o Eclipse (de preferencia pelo ADT Bundle do Android: http://developer.android.com/sdk/index.html)
 * Siga os passos de instalação do ADT Bundle: http://developer.android.com/sdk/installing/bundle.html
 * Instalar o Phonegap/Cordova:
