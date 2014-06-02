@@ -6,7 +6,7 @@ Avestruz primeiros passos:
 
 # Configuração do ambiente de trabalho:
 * Verificar as máquinas do laboratório Sidad
-* Melhorar os conhecimentos em Linux (comandos e instalações, alguns erros podem ocorrer durante alguns comandos, e a maioria das soluções envolve ter as variáveis do sistema adequadas, como o PATH, deem uma boa pesquisada sobre isso)
+* Melhorar os conhecimentos em Linux (comandos e instalações, alguns erros podem ocorrer durante alguns comandos, e a maioria das soluções envolve ter as variáveis do sistema adequadas, como o PATH, deem uma boa pesquisada sobre isso, _**mas muito cuidado ao mexer com variáveis do sistema!**_)
 * Verifique se o java ta instalado "**java -version**" senão, instale-o (link de ajuda: https://www.digitalocean.com/community/articles/how-to-install-java-on-ubuntu-with-apt-get)
 * Instalar Git: **$ sudo apt-get install git**
 * Instalar o Eclipse (de preferencia pelo ADT Bundle do Android: http://developer.android.com/sdk/index.html)
