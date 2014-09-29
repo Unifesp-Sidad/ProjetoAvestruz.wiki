@@ -1,4 +1,4 @@
-Avestruz primeiros passos:
+### Avestruz primeiros passos:
 # Meios de comunicação:
 * Crie uma conta no GitHub para poder sincronizar os códigos
 * Crie uma conta no Trello (https://trello.com), e mande um e-mail para mts.seven@gmail.com com o assunto "ADD TRELLO BOARD" (creio que é o jeito mais fácil de eu achar vocês para adicionar na board)
@@ -22,3 +22,54 @@ Avestruz primeiros passos:
 http://developer.android.com/training/basics/firstapp/creating-project.html
 * Siga os passos do Getting Started do Phonegap/Cordova:
 http://docs.phonegap.com/en/1.9.0/guide_getting-started_android_index.md.html  
+
+# Passos para configuração do MongoDB
+Lembre-se de usar todo comando com o prefixo "sudo" para evitar quaisquer tipo de problemas relacionados com permissão.
+
+- Primeiramente, baixe o arquivo compactado do MongoDB na sua máquina, pelo site http://www.mongodb.org/downloads
+- Em seguida, descomprima o arquivo baixado em 3 pastas, que servirão para a arquitetura Master-Slave que formarão o cluster das máquinas Mongo.
+- Dentro de cada pasta descompactada, há uma outra chamada "bin" onde deverá ser criado um arquivo mongodb.conf. Depois de criado, insira as seguintes linha no arquivo:
+
+	dbpath = <caminho onde estão as pastas descompactadas>
+	bind_ip = <IP da sua máquina>
+	port = 27018
+	replSet=damon
+	rest=true
+  
+        Os números da porta deverão ser diferentes.
+
+- Levante cada uma das instâncias através do comando a seguir, em cada uma das pastas descompactadas.
+
+	mongod -f <caminho da pasta>/bin/mongodb.conf
+
+- Execute o comando "mongo" em uma das instâncias criadas, que será a máquina primária (master).
+
+	mongo --port <porta configurada no mongodb.conf>
+
+	***** A imagem <Mongo 1> será utilizada
+
+- Inicialize a instância escolhida
+
+        rs.initiate()
+
+        ***** A imagem <Mongo 2>
+	A qualquer momento você poderá checar a situação do seu cluster pelo comando rs.status()
+
+- Adicione as máquinas secundárias ao cluster da primária
+
+	rs.add("<IP da sua máquina>:<porta da máquina secundária>")
+        rs.add("<IP da sua máquina>:<porta da máquina secundária>")
+
+- Verifique se tudo funcionou e as máquinas foram classificadas como "primary" ou "secundary", e se estão em cluster
+
+	rs.status()
+
+- Teste a configuração do cluster. Primeiramente através do Primary, e depois pelo Secundary
+
+	use test
+	db.coll.insert( { count:1 } )
+	db.coll.find()     (leitura pelo primary)
+	rs.slaveOk()       (leitura pelo secundary)
+	db.coll.find()
+
+  ***** Inserir imagem <Mongo 3>
