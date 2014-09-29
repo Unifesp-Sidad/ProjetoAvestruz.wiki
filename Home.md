@@ -57,8 +57,10 @@ Lembre-se de usar todo comando com o prefixo "sudo" para evitar quaisquer tipo d
 
 - Adicione as máquinas secundárias ao cluster da primária
 
-	rs.add("<IP da sua máquina>:<porta da máquina secundária>")
+
         rs.add("<IP da sua máquina>:<porta da máquina secundária>")
+
+        Dependendo da quantidade de máquinas, repita esse processo
 
 - Verifique se tudo funcionou e as máquinas foram classificadas como "primary" ou "secundary", e se estão em cluster
 
@@ -67,9 +69,13 @@ Lembre-se de usar todo comando com o prefixo "sudo" para evitar quaisquer tipo d
 - Teste a configuração do cluster. Primeiramente através do Primary, e depois pelo Secundary
 
 	use test
+
 	db.coll.insert( { count:1 } )
-	db.coll.find()     (leitura pelo primary)
-	rs.slaveOk()       (leitura pelo secundary)
-	db.coll.find()
+
+        db.coll.find()     (leitura pelo primary)
+
+        rs.slaveOk()       (leitura pelo secundary)
+
+        db.coll.find()
 
   ***** Inserir imagem <Mongo 3>
