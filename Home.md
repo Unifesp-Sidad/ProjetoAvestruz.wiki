@@ -44,7 +44,7 @@ Lembre-se de usar todo comando com o prefixo "sudo" para evitar quaisquer tipo d
 
 - Execute o comando "mongo" em uma das instâncias criadas, que será a máquina primária (master).
 
-	mongo --port <porta configurada no mongodb.conf>
+	mongo --port "porta configurada no mongodb.conf"
 
 	***** A imagem <Mongo 1> será utilizada
 
