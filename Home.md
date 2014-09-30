@@ -82,3 +82,8 @@ Lembre-se de usar todo comando com o prefixo "sudo" para evitar quaisquer tipo d
         db.coll.find()
 
 ![](http://i57.tinypic.com/dbplcm.png)
+
+
+Pode-se utilizar a interface do mongo no browser para checar o status do cluster. Digitando "localhost:28017/_replSet" no browser, aparecerá uma interface parecida com a imagem abaixo:
+
+![](http://i59.tinypic.com/hrcxlt.png)
