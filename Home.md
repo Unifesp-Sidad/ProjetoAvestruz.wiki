@@ -46,13 +46,14 @@ Lembre-se de usar todo comando com o prefixo "sudo" para evitar quaisquer tipo d
 
 	mongo --port "porta configurada no mongodb.conf"
 
-	***** A imagem <Mongo 1> será utilizada
+	![](http://oi59.tinypic.com/slr3tl.jpg)
 
 - Inicialize a instância escolhida
 
         rs.initiate()
 
-        ***** A imagem <Mongo 2>
+   ![](http://oi59.tinypic.com/iehwgh.jpg)
+
 	A qualquer momento você poderá checar a situação do seu cluster pelo comando rs.status()
 
 - Adicione as máquinas secundárias ao cluster da primária
@@ -66,6 +67,8 @@ Lembre-se de usar todo comando com o prefixo "sudo" para evitar quaisquer tipo d
 
 	rs.status()
 
+![](http://i58.tinypic.com/2hwgxnk.png)
+
 - Teste a configuração do cluster. Primeiramente através do Primary, e depois pelo Secundary
 
 	use test
@@ -78,4 +81,4 @@ Lembre-se de usar todo comando com o prefixo "sudo" para evitar quaisquer tipo d
 
         db.coll.find()
 
-  ***** Inserir imagem <Mongo 3>
+![](http://i57.tinypic.com/dbplcm.png)
