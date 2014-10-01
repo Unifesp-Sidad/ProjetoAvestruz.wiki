@@ -31,9 +31,13 @@ Lembre-se de usar todo comando com o prefixo "sudo" para evitar quaisquer tipo d
 - Dentro de cada pasta descompactada, há uma outra chamada "bin" onde deverá ser criado um arquivo mongodb.conf. Depois de criado, insira as seguintes linha no arquivo:
 
 	dbpath = <caminho onde estão as pastas descompactadas>
+
 	bind_ip = <IP da sua máquina>
+
 	port = 27018
+
 	replSet=damon
+
 	rest=true
   
         Os números da porta deverão ser diferentes.
