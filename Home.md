@@ -30,9 +30,9 @@ Lembre-se de usar todo comando com o prefixo "sudo" para evitar quaisquer tipo d
 - Em seguida, descomprima o arquivo baixado em 3 pastas, que servirão para a arquitetura Master-Slave que formarão o cluster das máquinas Mongo.
 - Dentro de cada pasta descompactada, há uma outra chamada "bin" onde deverá ser criado um arquivo mongodb.conf. Depois de criado, insira as seguintes linha no arquivo:
 
-	dbpath=<caminho onde estão as pastas descompactadas>
+	dbpath= "caminho onde estão as pastas descompactadas"
 
-	bind_ip=<IP da sua máquina>
+	bind_ip= "IP da sua máquina"
 
 	port=27018
 
