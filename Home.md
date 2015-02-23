@@ -10,8 +10,8 @@
 * Instalar o Eclipse (de preferencia pelo ADT Bundle do Android: http://developer.android.com/sdk/index.html, existe agora a IDE própria do Android, eu ainda estou avaliando-a para ver se é melhor do que o eclipse)
 * Siga os passos de instalação do ADT Bundle: http://developer.android.com/sdk/installing/bundle.html
 * (WINDOWS) Setar as variáveis do sistema para o Android:
-1. set ANDROID_HOME=C:\Users\"seu usuário"\AppData\Local\Android\sdk (pode mudar dependendo da sua instalação do sdk...)
-2. set PATH=%PATH%;%ANDROID_HOME%\tools;%ANDROID_HOME%\platform-tools
+**set ANDROID_HOME=C:\Users\"seu usuário"\AppData\Local\Android\sdk** (pode mudar dependendo da sua instalação do sdk...)
+**set PATH=%PATH%;%ANDROID_HOME%\tools;%ANDROID_HOME%\platform-tools**
 * Instalar o Phonegap/Cordova:
  1. Instalar NodeJS: https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
  2. Instalar Ant: **$ sudo apt-get -u install ant**
