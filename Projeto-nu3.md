@@ -14,27 +14,36 @@ Nosso laboratório na Unifesp localiza-se no térreo, ao lado da biblioteca (Lab
 
 Seria interessante que você aprimorasse seus conhecimentos sobre Linux, pois todas as máquinas (computadores) do Lab estão configuradas para Linux. Os procedimentos para instalar um programa no Linux é diferente de quando instalamos o mesmo programa no Windows, por exemplo. Porém, tome muito cuidado ao manipular as variáveis do sistema!
 
+
+###Java
+
 Abra o Terminal (Linux) ou o Prompt de Comando (Windows) e verifique se o Java está instalado.
 * Digite **java -version** e dê enter
 
 Caso não esteja instalado, acesse o site do [Java](https://www.java.com) e instale-o. Se você estiver usando o Linux, leia as [instruções](https://www.java.com/pt_BR/download/help/linux_x64_install.xml) primeiramente. (Obs: verifique se as instruções se aplicam a sua plataforma. Se não, abaixo há links que o redirecionarão para outros tutoriais.)
 
+###Phonegap / Apache Cordova
 
+[Phonegap](http://phonegap.com) e Cordova são duas plataformas distintas que têm a mesma função de auxiliar no desenvolvimento de Aplicativos Web para Mobiles. Ou seja, na hora da instalação, você pode optar por um ou outro. Neste tutorial, 
 
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
 
-* Instalar Git: **$ sudo apt-get install git**
-* Instalar o Eclipse (de preferencia pelo ADT Bundle do Android: http://developer.android.com/sdk/index.html, existe agora a IDE própria do Android, eu ainda estou avaliando-a para ver se é melhor do que o eclipse)
-* Siga os passos de instalação do ADT Bundle: http://developer.android.com/sdk/installing/bundle.html
-* (WINDOWS) Setar as variáveis do sistema para o Android:
-**set ANDROID_HOME=C:\Users\"seu usuário"\AppData\Local\Android\sdk** (pode mudar dependendo da sua instalação do sdk...)
-**set PATH=%PATH%;%ANDROID_HOME%\tools;%ANDROID_HOME%\platform-tools**
 * Instalar o Phonegap/Cordova:
  1. Instalar NodeJS: https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
  2. Instalar Ant: **$ sudo apt-get -u install ant**
  3. Teste a instalação do Node invocando **node** e **npm** no console
  4. Instale o Phonegap/Cordova: **$ sudo npm install -g cordova**
+
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+
+ECLIPSE - DEIXAR MAIS PARA O FINAL DO TUTORIAL (ele serve para encontrar os erros do programa mais facilmente. logcat)
+* Instalar o Eclipse (de preferencia pelo ADT Bundle do Android: http://developer.android.com/sdk/index.html, existe agora a IDE própria do Android, eu ainda estou avaliando-a para ver se é melhor do que o eclipse)
+* (WINDOWS) Setar as variáveis do sistema para o Android:
+**set ANDROID_HOME=C:\Users\"seu usuário"\AppData\Local\Android\sdk** (pode mudar dependendo da sua instalação do sdk...)
+**set PATH=%PATH%;%ANDROID_HOME%\tools;%ANDROID_HOME%\platform-tools**
+
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
 
 # Primeiro projeto teste:
 * Siga os passos do Getting Started do Android:
