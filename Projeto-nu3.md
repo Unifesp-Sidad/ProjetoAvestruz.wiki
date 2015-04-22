@@ -4,21 +4,26 @@ Por meio deste texto, será explicado quais os primeiros passos que você deve d
 
 ###GitHub
 
-Crie uma conta no [GitHub](https://github.com/). É por aqui que os integrantes trocam e atualizam as informações sobre os códigos do projeto. Ele será útil para quando você estiver programando.
+Crie uma conta no [GitHub](https://github.com/). É por aqui que os integrantes trocam e atualizam as informações sobre os códigos do projeto. Ele será útil quando você estiver programando.
+
+Instale também o [Git](http://git-scm.com/). Se você estiver operando o Linux, abra o terminal e digite **sudo apt-get install git** e dê enter.
 
 ###Laboratório Sidad
 
 Nosso laboratório na Unifesp localiza-se no térreo, ao lado da biblioteca (Lab 02). Há computadores disponíveis no local para que você possa desenvolver o projeto. Se preferir, você pode utilizar seu próprio computador portátil.
 
-Seria interessante se você aprimorasse seus conhecimentos sobre Linux, pois todas as máquinas (computadores) do Lab estão configuradas para Linux. Os procedimentos para instalar um programa no Linux é diferente de quando instalamos o mesmo programa no Windows, por exemplo. Porém, tome muito cuidado ao manipular as variáveis do sistema!
+Seria interessante que você aprimorasse seus conhecimentos sobre Linux, pois todas as máquinas (computadores) do Lab estão configuradas para Linux. Os procedimentos para instalar um programa no Linux é diferente de quando instalamos o mesmo programa no Windows, por exemplo. Porém, tome muito cuidado ao manipular as variáveis do sistema!
 
-Abra o Terminal (Linux) ou o Prompt de Comando (Windows) e verifique qual a Versão Java instalado.
+Abra o Terminal (Linux) ou o Prompt de Comando (Windows) e verifique se o Java está instalado.
 * Digite **java -version** e dê enter
+
+Caso não esteja instalado, acesse o site do [Java](https://www.java.com) e instale-o. Se você estiver usando o Linux, leia as [instruções](https://www.java.com/pt_BR/download/help/linux_x64_install.xml) primeiramente. (Obs: verifique se as instruções se aplicam a sua plataforma. Se não, abaixo há links que o redirecionarão para outros tutoriais.)
+
+
 
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
 
-* Verifique se o java ta instalado "**java -version**" senão, instale-o (link de ajuda: https://www.digitalocean.com/community/articles/how-to-install-java-on-ubuntu-with-apt-get)
 * Instalar Git: **$ sudo apt-get install git**
 * Instalar o Eclipse (de preferencia pelo ADT Bundle do Android: http://developer.android.com/sdk/index.html, existe agora a IDE própria do Android, eu ainda estou avaliando-a para ver se é melhor do que o eclipse)
 * Siga os passos de instalação do ADT Bundle: http://developer.android.com/sdk/installing/bundle.html
