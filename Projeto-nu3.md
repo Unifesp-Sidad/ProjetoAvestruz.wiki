@@ -1,10 +1,23 @@
-### Avestruz primeiros passos:
-# Meios de comunicação:
-* Crie uma conta no GitHub para poder sincronizar os códigos
+Bem vindo ao Projeto nu3!
 
-# Configuração do ambiente de trabalho:
-* Verificar as máquinas do laboratório Sidad
-* Melhorar os conhecimentos em Linux (comandos e instalações, alguns erros podem ocorrer durante alguns comandos, e a maioria das soluções envolve ter as variáveis do sistema adequadas, como o PATH, deem uma boa pesquisada sobre isso, _**mas muito cuidado ao mexer com variáveis do sistema!**_)
+Por meio deste texto, será explicado quais os primeiros passos que você deve dar para iniciar o Projeto nu3 conosco. É necessário instalar alguns programas, por exemplo.
+
+###GitHub
+
+Crie uma conta no [GitHub](https://github.com/). É por aqui que os integrantes trocam e atualizam as informações sobre os códigos do projeto. Ele será útil para quando você estiver programando.
+
+###Laboratório Sidad
+
+Nosso laboratório na Unifesp localiza-se no térreo, ao lado da biblioteca (Lab 02). Há computadores disponíveis no local para que você possa desenvolver o projeto. Se preferir, você pode utilizar seu próprio computador portátil.
+
+Seria interessante se você aprimorasse seus conhecimentos sobre Linux, pois todas as máquinas (computadores) do Lab estão configuradas para Linux. Os procedimentos para instalar um programa no Linux é diferente de quando instalamos o mesmo programa no Windows, por exemplo. Porém, tome muito cuidado ao manipular as variáveis do sistema!
+
+Abra o Terminal (Linux) ou o Prompt de Comando (Windows) e verifique qual a Versão Java instalado.
+* Digite **java -version** e dê enter
+
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+
 * Verifique se o java ta instalado "**java -version**" senão, instale-o (link de ajuda: https://www.digitalocean.com/community/articles/how-to-install-java-on-ubuntu-with-apt-get)
 * Instalar Git: **$ sudo apt-get install git**
 * Instalar o Eclipse (de preferencia pelo ADT Bundle do Android: http://developer.android.com/sdk/index.html, existe agora a IDE própria do Android, eu ainda estou avaliando-a para ver se é melhor do que o eclipse)
