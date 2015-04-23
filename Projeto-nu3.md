@@ -20,20 +20,18 @@ Seria interessante que você aprimorasse seus conhecimentos sobre Linux, pois to
 Abra o Terminal (Linux) ou o Prompt de Comando (Windows) e verifique se o Java está instalado.
 * Digite **java -version** e dê enter
 
-Caso não esteja instalado, acesse o site do [Java](https://www.java.com) e instale-o. Se você estiver usando o Linux, leia as [instruções](https://www.java.com/pt_BR/download/help/linux_x64_install.xml) primeiramente. (Obs: verifique se as instruções se aplicam a sua plataforma. Se não, abaixo há links que o redirecionarão para outros tutoriais.)
+Caso não esteja instalado, acesse o site do [Java](https://www.java.com) e instale-o. Se você estiver usando o Linux, leia as [instruções](https://www.java.com/pt_BR/download/help/linux_x64_install.xml) primeiramente. (Obs: verifique se as instruções se aplicam a sua plataforma. Se não, no mesmo site em que entrou, há links que o redirecionarão para outros tutoriais.)
 
 ###Phonegap / Apache Cordova
 
-[Phonegap](http://phonegap.com) e Cordova são duas plataformas distintas que têm a mesma função de auxiliar no desenvolvimento de Aplicativos Web para Mobiles. Ou seja, na hora da instalação, você pode optar por um ou outro. Neste tutorial, 
+[Phonegap](http://phonegap.com) e Cordova são duas plataformas distintas que têm a mesma função de auxiliar no desenvolvimento de Aplicativos Web para Mobiles. Ou seja, na hora da instalação, você pode optar por um ou outro. Neste tutorial, optou-se pelo [Cordova](https://cordova.apache.org).
 
-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+Pasos para a instalação do Cordova:
 
-
-* Instalar o Phonegap/Cordova:
- 1. Instalar NodeJS: https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
- 2. Instalar Ant: **$ sudo apt-get -u install ant**
- 3. Teste a instalação do Node invocando **node** e **npm** no console
- 4. Instale o Phonegap/Cordova: **$ sudo npm install -g cordova**
+1. Instalar **NodeJS** (biblioteca):  entre [neste tutorial](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager) e procure qual a versão do seu Sistema Operacional (Windows, tipo do Linux...) e siga os passos de instalação. Caso ele peça para que você rode algo em "*root*", basta escrever a palavra **sudo** no terminal, antes do comando.
+2. Para ver se a instalação foi efetivada, invoque o comando **node** e **npm**.
+3. Instalar **Ant** (compilador): digite **sudo apt-get -u install ant**.
+4. Por fim, instalar o **Cordova**: digite **sudo npm install -g cordova** no terminal.
 
 bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
 
