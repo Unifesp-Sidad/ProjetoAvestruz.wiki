@@ -33,23 +33,24 @@ Pasos para a instalação do Cordova:
 3. Instalar **Ant** (compilador): digite **sudo apt-get -u install ant**.
 4. Por fim, instalar o **Cordova**: digite **sudo npm install -g cordova** no terminal.
 
-bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
 
-ECLIPSE - DEIXAR MAIS PARA O FINAL DO TUTORIAL (ele serve para encontrar os erros do programa mais facilmente. logcat)
-* Instalar o Eclipse (de preferencia pelo ADT Bundle do Android: http://developer.android.com/sdk/index.html, existe agora a IDE própria do Android, eu ainda estou avaliando-a para ver se é melhor do que o eclipse)
-* (WINDOWS) Setar as variáveis do sistema para o Android:
-**set ANDROID_HOME=C:\Users\"seu usuário"\AppData\Local\Android\sdk** (pode mudar dependendo da sua instalação do sdk...)
-**set PATH=%PATH%;%ANDROID_HOME%\tools;%ANDROID_HOME%\platform-tools**
+###Eclipse
 
-bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+O [Eclipse](https://eclipse.org/) é um programa auxiliar que facilita a detecção de erros no seu código (via logcat).
 
-# Primeiro projeto teste:
+Alguns programadores preferem trabalhar com o [Android Studio](http://developer.android.com/sdk/index.html), que possui a mesma função do Eclipse. Caso opte por este, baixe a versão *All Android Studio Packages*, de acordo com o seu Sistema Operacional (Windows, Linux...)
+
+* Para os usuários do Windows: é necessário setar as variáveis do sistema para o Android (PATH)
+
+### Primeiro projeto teste:
 * Siga os passos do Getting Started do Android:
 http://developer.android.com/training/basics/firstapp/creating-project.html
 * Siga os passos do Getting Started do Phonegap/Cordova:
 http://docs.phonegap.com/en/1.9.0/guide_getting-started_android_index.md.html  
 
-# Passos para configuração do MongoDB
+## Para os alunos que trabalharão com o Servidor:
+
+### Passos para configuração do MongoDB
 Lembre-se de usar todo comando com o prefixo "sudo" para evitar quaisquer tipo de problemas relacionados com permissão.
 
 - Primeiramente, baixe o arquivo compactado do MongoDB na sua máquina, pelo site http://www.mongodb.org/downloads
