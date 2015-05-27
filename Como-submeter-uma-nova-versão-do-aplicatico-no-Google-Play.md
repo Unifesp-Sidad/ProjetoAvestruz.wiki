@@ -12,7 +12,7 @@ O versionCode é um número inteiro que identifica o número da versão e deve s
 
 Na pasta do aplicativo, mais especificamente do projeto android (.../plataform/android), criar um aquivo texto chamado **ant.properties**. Dentro deste arquivo *.properties*, diga aonde está localizado sua chave privada:
   
-         key.store=/Users/username/Documents/path/to/my-release-key.keystore
+         key.store=/Users/username/Documents/path/to/nu3key.keystore
          key.alias=nu3
 
 Sendo o **key.store** o caminho de onde está localizado a chave (a partir do drive C, no Windows) e o **key.alias** o nome da aplicação criado junto da chave privada (neste caso, é nu3).
@@ -34,6 +34,40 @@ Assim que a execução terminar, verifique se na pasta (.../platforms/android/bi
 
 Versão Debug é a versão de testes, que é constantemente alterada pelos desenvolvedores enquanto a Versão Release é a versão final, que será acessada pelo usuário no Google Play. O Google Play aceita apenas a versão release (do usuário), portanto, é necessário transformar a versão debug em release. Perceba que todos os arquivos gerados anteriormente são de *debug*.
 
+###Gerando .apk para release
+
+Acesse novamente o diretório do android e execute o comando **ant release**:
+
+        cd platforms/android
+        ant release
+
+Provavelmente nesta etapa será requisitada a senha da nossa **keystore** e de nosso alias **nu3**.
+Insira a mesma senha para ambos.
+
+Verifique agora que na pasta platforms/android/bin temos versões release de nosso app:
+
+        AppName-release.apk 
+        AppName-release-unaligned.apk 
+        AppName-release-unsigned.apk 
+        AppName-release-unsigned.apk.d
+
+
+Agora, acesse a pasta /bin através do prompt e execute os seguintes comandos **jarsigner**:
+
+        cd bin
+        jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore /Users/username/Documents/path/to/nu3key.keystore AppName-release-unsigned.apk nu3
+
+Insira novamente a senha da chave.
+
+Agora, verifique o release app para verificar se ele foi assinado corretamente:
+
+        jarsigner -verify -verbose -certs AppName-release-unsigned.apk
+
+Então, basta executar um **zipalign** para gerar o .apk final:
+
+        zipalign -v 4 AppName-release-unsigned.apk AppName.apk
+
+Aparecerá uma mensagem de **"Verification successful"**, e agora, basta submeter ao Google Play através do dashboard de desenvolvedor.
 
 
 
