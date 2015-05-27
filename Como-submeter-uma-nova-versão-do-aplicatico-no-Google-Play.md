@@ -2,6 +2,8 @@ Neste tutorial será explicado como submeter uma nova versão do aplicativo nu3 
 
 Os procedimentos seguidos para atualizar uma versão no Google Play é diferente de quando postamos o aplicativo pela primeira vez. Nas próximas vezes, o Google Play precisa reconhecer que seu aplicativo é a mesma da postada anteriormente (porém modificado) e **substituí-la pela nova versão**. Para ocorrer esta identificação, todo aplicativo possui uma chave única **(keystore)** que funciona como uma assinatura digital. Esta chave é **secreta** e somente os integrantes do Projeto nu3 a tem (senão qualquer pessoa poderia modificar nosso aplicativo). Para ter acesso a keystore, fale com um dos integrantes.
 
+![](http://postimg.org/image/anwizp9mh/)
+
 ###Atualizando a chave da nova versão
 
 Na pasta do aplicativo (.../plataform/android), criar um aquivo texto chamado **ant.properties**. Dentro deste arquivo *.properties*, digite:
