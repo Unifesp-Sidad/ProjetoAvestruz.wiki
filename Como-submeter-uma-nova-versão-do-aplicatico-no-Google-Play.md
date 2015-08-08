@@ -69,11 +69,3 @@ Então, basta executar um **zipalign** para gerar o .apk final:
 
 Aparecerá uma mensagem de **"Verification successful"**, e agora, basta submeter ao Google Play através do dashboard de desenvolvedor.
 
-
-
-_______________________________________________- Os próximos paragrafos estão em edição ainda
-###Google Play
-
-Vamos agora apenas conhecer o site em que as novas versões serão publicadas.
-
-Entre no site do [Desenvolvedor](https://play.google.com/apps/publish) da Google Play. O site pedirá um usuário e uma senha. Peça estes dados a um dos integrantes do Projeto.
